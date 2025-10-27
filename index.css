@@ -1,0 +1,85 @@
+body {
+  font-family: Georgia, serif;
+  margin: 2rem auto;
+  max-width: 900px;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+main {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+section {
+  flex: 1;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  background-color: #fafafa;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.list li:hover {
+  background-color: #f0f0f0;
+}
+
+.list li a {
+  text-decoration: none;
+  color:inherit;
+  display: block;
+}
+
+
+.party h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.party figure {
+  margin: 0.5rem 0;
+}
+
+.party img {
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+.party p {
+  margin: 0.5rem 0 1rem 0;
+}
+
+
+.party p:nth-of-type(1) {
+  font-style: italic;
+}
+
+
+@media (max-width: 700px) {
+  main {
+    flex-direction: column;
+  }
+}
